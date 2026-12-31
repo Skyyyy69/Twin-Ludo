@@ -35,13 +35,13 @@ import {
    PASTE YOUR FIREBASE CONFIG BELOW (from Project Settings)
    --------------------------------------------------------- */
 const firebaseConfig = {
-  apiKey: 'YOUR_API_KEY',
-  authDomain: 'YOUR_PROJECT_ID.firebaseapp.com',
-  databaseURL: 'https://YOUR_PROJECT_ID-default-rtdb.firebaseio.com',
-  projectId: 'YOUR_PROJECT_ID',
-  storageBucket: 'YOUR_PROJECT_ID.appspot.com',
-  messagingSenderId: 'YOUR_MESSAGING_SENDER_ID',
-  appId: 'YOUR_APP_ID',
+  apiKey: 'AIzaSyD0prm7ME3yeBkSb9RMDqR9iSD3RK4E4dY',
+  authDomain: 'twin-ludo.firebaseapp.com',
+  databaseURL: 'https://twin-ludo-default-rtdb.asia-southeast1.firebasedatabase.app',
+  projectId: 'twin-ludo',
+  storageBucket: 'twin-ludo.firebasestorage.app',
+  messagingSenderId: '34745950566',
+  appId: '1:34745950566:web:56cc2470e6bf617f9f68a7',
 };
 
 export function isFirebaseConfigured() {
